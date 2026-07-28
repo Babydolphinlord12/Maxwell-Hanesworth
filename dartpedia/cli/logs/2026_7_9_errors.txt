@@ -1,0 +1,9 @@
+[2026-07-09 14:25:13.463524 - errors] WARNING: ArgumentException: The first word of input must be a command. 
+[2026-07-09 14:33:49.413262 - errors] WARNING: No search results for "nonononoanonaofnosfa" 
+[2026-07-09 14:33:49.415859 - errors] WARNING: No search results for "nonononoanonaofnosfa" 
+[2026-07-09 14:33:49.415980 - errors] WARNING: null 
+[2026-07-09 14:33:49.416113 - errors] INFO: search:   Search for Wikipedia articles. 
+[2026-07-09 14:34:07.000023 - errors] WARNING: No search results for "asdf_nonexistent_article_12345" 
+[2026-07-09 14:34:07.002470 - errors] WARNING: No search results for "asdf_nonexistent_article_12345" 
+[2026-07-09 14:34:07.002677 - errors] WARNING: null 
+[2026-07-09 14:34:07.002986 - errors] INFO: search:   Search for Wikipedia articles. 

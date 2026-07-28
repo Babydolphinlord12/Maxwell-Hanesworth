@@ -9,12 +9,12 @@
         "packageRef" : {
           "identity" : "flutterframework",
           "kind" : "fileSystem",
-          "location" : "/Users/maxwellhanesworth/Maxwell-Hanesworth/Maxwell-Hanesworth/my_app/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework",
+          "location" : "/Users/maxwellhanesworth/Maxwell-Hanesworth/Maxwell-Hanesworth/rolodex/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework",
           "name" : "FlutterFramework"
         },
         "state" : {
           "name" : "fileSystem",
-          "path" : "/Users/maxwellhanesworth/Maxwell-Hanesworth/Maxwell-Hanesworth/my_app/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
+          "path" : "/Users/maxwellhanesworth/Maxwell-Hanesworth/Maxwell-Hanesworth/rolodex/ios/Flutter/ephemeral/Packages/.packages/FlutterFramework"
         },
         "subpath" : "flutterframework"
       }
